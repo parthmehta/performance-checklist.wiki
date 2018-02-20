@@ -27,3 +27,5 @@
 1. If the user is offline, then cache the actions performed by user and as soon as the user is online,  sync it with server. 
 1. The data contract of API’s must be exact as per the required data on the UI. API’s should send processed data as needed on the UI and no extra data.
 1. Delete the data/cookies stored in browsers if not needed.
+1. Use Streaming JSON for better performance. Mainly used for displaying search results. 
+
