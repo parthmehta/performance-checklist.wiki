@@ -22,3 +22,5 @@
 1. Query optimizations
 1. Using replica sets to read data.
 1. Using views to read data.
+1. If using Mongoose with MongoDB, use .lean() function for getting the direct JavaScript object avoiding any ORM processing. 
+
